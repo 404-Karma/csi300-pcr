@@ -1,69 +1,69 @@
 【内部交叉验证】各 PCR 序列相关性：
-  • cffex_io_volume_pcr vs cffex_io_oi_pcr: -0.054
-  • cffex_io_volume_pcr vs cffex_io_amount_pcr: 0.668
-  • cffex_io_volume_pcr vs sse_300etf_volume_pcr: 0.392
-  • cffex_io_volume_pcr vs sse_300etf_oi_pcr: -0.346
-  • cffex_io_volume_pcr vs szse_300etf_volume_pcr: 0.181
-  • cffex_io_volume_pcr vs szse_300etf_oi_pcr: -0.342
-  • cffex_io_volume_pcr vs total_volume_pcr: 0.424
-  • cffex_io_volume_pcr vs total_oi_pcr: -0.350
-  • cffex_io_oi_pcr vs cffex_io_amount_pcr: -0.360
-  • cffex_io_oi_pcr vs sse_300etf_volume_pcr: 0.070
-  • cffex_io_oi_pcr vs sse_300etf_oi_pcr: 0.484
-  • cffex_io_oi_pcr vs szse_300etf_volume_pcr: -0.044
-  • cffex_io_oi_pcr vs szse_300etf_oi_pcr: 0.042
-  • cffex_io_oi_pcr vs total_volume_pcr: 0.038
-  • cffex_io_oi_pcr vs total_oi_pcr: 0.475
-  • cffex_io_amount_pcr vs sse_300etf_volume_pcr: 0.091
-  • cffex_io_amount_pcr vs sse_300etf_oi_pcr: -0.633
-  • cffex_io_amount_pcr vs szse_300etf_volume_pcr: 0.014
-  • cffex_io_amount_pcr vs szse_300etf_oi_pcr: -0.499
-  • cffex_io_amount_pcr vs total_volume_pcr: 0.107
-  • cffex_io_amount_pcr vs total_oi_pcr: -0.637
-  • sse_300etf_volume_pcr vs sse_300etf_oi_pcr: 0.133
-  • sse_300etf_volume_pcr vs szse_300etf_volume_pcr: 0.461
-  • sse_300etf_volume_pcr vs szse_300etf_oi_pcr: 0.116
-  • sse_300etf_volume_pcr vs total_volume_pcr: 0.970
-  • sse_300etf_volume_pcr vs total_oi_pcr: 0.138
-  • sse_300etf_oi_pcr vs szse_300etf_volume_pcr: 0.114
-  • sse_300etf_oi_pcr vs szse_300etf_oi_pcr: 0.727
-  • sse_300etf_oi_pcr vs total_volume_pcr: 0.127
+  • cffex_io_volume_pcr vs cffex_io_oi_pcr: -0.055
+  • cffex_io_volume_pcr vs cffex_io_amount_pcr: 0.665
+  • cffex_io_volume_pcr vs sse_300etf_volume_pcr: 0.389
+  • cffex_io_volume_pcr vs sse_300etf_oi_pcr: -0.331
+  • cffex_io_volume_pcr vs szse_300etf_volume_pcr: 0.179
+  • cffex_io_volume_pcr vs szse_300etf_oi_pcr: -0.344
+  • cffex_io_volume_pcr vs total_volume_pcr: 0.382
+  • cffex_io_volume_pcr vs total_oi_pcr: -0.300
+  • cffex_io_oi_pcr vs cffex_io_amount_pcr: -0.362
+  • cffex_io_oi_pcr vs sse_300etf_volume_pcr: 0.083
+  • cffex_io_oi_pcr vs sse_300etf_oi_pcr: 0.427
+  • cffex_io_oi_pcr vs szse_300etf_volume_pcr: -0.042
+  • cffex_io_oi_pcr vs szse_300etf_oi_pcr: 0.043
+  • cffex_io_oi_pcr vs total_volume_pcr: -0.009
+  • cffex_io_oi_pcr vs total_oi_pcr: 0.398
+  • cffex_io_amount_pcr vs sse_300etf_volume_pcr: 0.114
+  • cffex_io_amount_pcr vs sse_300etf_oi_pcr: -0.660
+  • cffex_io_amount_pcr vs szse_300etf_volume_pcr: 0.009
+  • cffex_io_amount_pcr vs szse_300etf_oi_pcr: -0.500
+  • cffex_io_amount_pcr vs total_volume_pcr: 0.114
+  • cffex_io_amount_pcr vs total_oi_pcr: -0.581
+  • sse_300etf_volume_pcr vs sse_300etf_oi_pcr: 0.135
+  • sse_300etf_volume_pcr vs szse_300etf_volume_pcr: 0.558
+  • sse_300etf_volume_pcr vs szse_300etf_oi_pcr: 0.129
+  • sse_300etf_volume_pcr vs total_volume_pcr: 0.976
+  • sse_300etf_volume_pcr vs total_oi_pcr: 0.142
+  • sse_300etf_oi_pcr vs szse_300etf_volume_pcr: 0.135
+  • sse_300etf_oi_pcr vs szse_300etf_oi_pcr: 0.735
+  • sse_300etf_oi_pcr vs total_volume_pcr: 0.130
   • sse_300etf_oi_pcr vs total_oi_pcr: 0.992
-  • szse_300etf_volume_pcr vs szse_300etf_oi_pcr: 0.182
-  • szse_300etf_volume_pcr vs total_volume_pcr: 0.650
-  • szse_300etf_volume_pcr vs total_oi_pcr: 0.125
-  • szse_300etf_oi_pcr vs total_volume_pcr: 0.135
-  • szse_300etf_oi_pcr vs total_oi_pcr: 0.797
-  • total_volume_pcr vs total_oi_pcr: 0.134
+  • szse_300etf_volume_pcr vs szse_300etf_oi_pcr: 0.183
+  • szse_300etf_volume_pcr vs total_volume_pcr: 0.838
+  • szse_300etf_volume_pcr vs total_oi_pcr: 0.112
+  • szse_300etf_oi_pcr vs total_volume_pcr: 0.104
+  • szse_300etf_oi_pcr vs total_oi_pcr: 0.774
+  • total_volume_pcr vs total_oi_pcr: 0.168
 
 【上交所官方 spot check】
-  最近尝试 10 个交易日，成功比对 10 天：
+  最近尝试 10 个交易日，成功比对 3 天：
   • 成交量 PCR 最大偏差: 0.0000，平均偏差: 0.0000
   • 持仓量 PCR 最大偏差: 0.0000，平均偏差: 0.0000
   （偏差≈0 表示我们计算与上交所官方披露一致）
 
 【与 300ETF 期权波动率指数 QVIX 交叉验证】
   • cffex_io_volume_pcr vs QVIX: 0.148（同向为正，PCR 与波动率同为情绪恐慌指标）
-  • sse_300etf_volume_pcr vs QVIX: 0.155（同向为正，PCR 与波动率同为情绪恐慌指标）
-  • total_volume_pcr vs QVIX: 0.151（同向为正，PCR 与波动率同为情绪恐慌指标）
+  • sse_300etf_volume_pcr vs QVIX: 0.120（同向为正，PCR 与波动率同为情绪恐慌指标）
+  • total_volume_pcr vs QVIX: 0.108（同向为正，PCR 与波动率同为情绪恐慌指标）
 
 【CFFEX vs SSE 方向一致性验证】
-  • CFFEX IO 成交量 PCR 与 SSE 300ETF 成交量 PCR 日涨跌同向比例: 67.6%
+  • CFFEX IO 成交量 PCR 与 SSE 300ETF 成交量 PCR 日涨跌同向比例: 66.2%
   （比例>50% 说明两个独立交易所的情绪指标趋势一致）
 
 【与沪深300已实现波动率交叉验证】（完全独立于期权数据）
-  • cffex_io_volume_pcr vs 5日已实现波动率: 0.124
-  • cffex_io_volume_pcr vs 20日已实现波动率: 0.274
-  • sse_300etf_volume_pcr vs 5日已实现波动率: 0.039
-  • sse_300etf_volume_pcr vs 20日已实现波动率: -0.024
-  • total_volume_pcr vs 5日已实现波动率: 0.021
-  • total_volume_pcr vs 20日已实现波动率: -0.037
+  • cffex_io_volume_pcr vs 5日已实现波动率: 0.121
+  • cffex_io_volume_pcr vs 20日已实现波动率: 0.273
+  • sse_300etf_volume_pcr vs 5日已实现波动率: -0.015
+  • sse_300etf_volume_pcr vs 20日已实现波动率: -0.114
+  • total_volume_pcr vs 5日已实现波动率: -0.034
+  • total_volume_pcr vs 20日已实现波动率: -0.061
 
 ============================================================
 PCR 与指数高低点规律初探（统计口径：CFFEX 沪深300股指期权成交量 PCR）
 ============================================================
-区间: 20241216 ~ 20261214
-PCR 均值: 0.643  |  中位数: 0.638
+区间: 20241216 ~ 20261215
+PCR 均值: 0.644  |  中位数: 0.638
 PCR 最小值: 0.366  |  最大值: 0.953
 
 成交量 PCR 与指数通常呈负相关：
@@ -71,8 +71,8 @@ PCR 最小值: 0.366  |  最大值: 0.953
   - PCR 极低（<15% 分位）往往对应市场情绪贪婪，指数处于高位区域。
 
 PCR 高位后 5 日平均涨跌幅: +0.87%
-PCR 低位后 5 日平均涨跌幅: -0.01%
-PCR 与未来5日收益率相关性: 0.100
+PCR 低位后 5 日平均涨跌幅: +0.01%
+PCR 与未来5日收益率相关性: 0.099
 
 注意：PCR 仅为情绪指标，需结合趋势、波动率、资金流综合判断。
 ============================================================
